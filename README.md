@@ -1,32 +1,36 @@
 # Guilherme Tavares
 
-**Software engineering · AI tools · Data & cloud platforms**
+[**Fale comigo sobre um projeto**](https://gtechgo.com/?utm_source=github&utm_medium=profile&utm_campaign=projetos#contato) · [Portfólio](https://tavaresgmg.github.io/) · [LinkedIn](https://www.linkedin.com/in/tavaresgmg/) · [English](#english)
 
-Platform Lead at Claravista · Codex Ambassador in Goiânia, Brazil
+Sou engenheiro de software em Goiânia. Lidero a engenharia de plataforma na **ClaraVista**, onde trabalho com dados de clientes do varejo. Fundei a [GTech](https://gtechgo.com/) e sou cofundador do [Viajadoras](https://viajadoras.com/), um aplicativo para mulheres encontrarem companhia para viajar.
 
-I build software across backend, frontend, data pipelines, and cloud infrastructure. At Claravista, I lead platform engineering, connecting architecture decisions with the work of shipping and operating products.
+## Quando alguém falta à mentoria, quem fica com a vaga?
 
-I'm interested in making AI useful in everyday engineering: working with existing codebases, checking results, and keeping systems maintainable. I also organize community meetups and teach practical workflows with Codex.
+No app que desenvolvi para o **DevFest Cerrado**, quem reservou uma vaga tinha dez minutos depois do início da mentoria para ler o QR Code da sala. Passado esse prazo, o app liberava a vaga para a próxima pessoa da fila.
 
-## What I work on
+Na edição de 2026, o app registrou **533 pessoas cadastradas**, **233 reservas** de mentorias e workshops e **6.282 leituras de QR Code**.
 
-- **Platforms & products** — APIs, integrations, data systems, and the infrastructure behind them.
-- **AI for engineering** — tools and workflows for coding agents, from task scoping to verification.
-- **Developer community** — talks, workshops, and local events that bring developers together to build and share.
+[Ver o aplicativo](https://gtechgo.com/#devfest) · [Código da fila](https://github.com/tavaresgmg/devfest-cerrado-2026/blob/main/worker/mentorship.ts#L21-L28) · [Testes da API](https://github.com/tavaresgmg/devfest-cerrado-2026/blob/main/tests/api/api.check.mjs)
 
-## Selected projects
+## Outros projetos
 
-| Project | Focus |
-| :--- | :--- |
-| [Groundcraft](https://github.com/tavaresgmg/groundcraft) | A Codex plugin for autonomous work, with explicit scope, verification, and human decision boundaries. |
-| [Cairn](https://github.com/tavaresgmg/cairn) | Experimental workflow routing for Codex and Claude Code, designed around existing codebases. |
-| [GeraTreino](https://github.com/tavaresgmg/geratreino) | An AI workout planning application for trainers, gyms, and their clients. |
-| [SegVerde](https://github.com/tavaresgmg/segverde) | Agricultural traceability project. Third place at AgroStartup 2025. |
+| Projeto | Por onde começar |
+| --- | --- |
+| [SegVerde](https://github.com/tavaresgmg/segverde) | [Explore o histórico de um lote](https://tavaresgmg.github.io/segverde/) no protótipo que levou nossa equipe ao 3º lugar no AgroStartup 2025. |
+| [GeraTreino](https://github.com/tavaresgmg/geratreino) | Veja [como o perfil do aluno vira uma solicitação para o modelo](https://github.com/tavaresgmg/geratreino/blob/main/lib/prompts/workout-generator.ts). |
+| [Simplify](https://github.com/tavaresgmg/codex-simplify-skill) | Uma [skill para o Codex](https://github.com/tavaresgmg/codex-simplify-skill/blob/main/SKILL.md) que orienta a refatoração e a verificação do comportamento do código. |
+| [Groundcraft](https://github.com/tavaresgmg/groundcraft) | Como definir o escopo de uma tarefa para o Codex e [avaliar o resultado](https://github.com/tavaresgmg/groundcraft/tree/main/evals). |
 
-## Community & applied work
+## Comunidade
 
-As a [Codex Ambassador](https://developers.openai.com/community/codex-ambassadors), I organize community events in Goiânia and share practical ways to use AI in software development. My talks and workshops also cover infrastructure, DevOps, and cloud workflows.
+Sou OpenAI Codex Ambassador e lidero o **AI Tinkerers Goiânia**. Nos encontros, mostramos os projetos funcionando e conversamos sobre o que deu errado pelo caminho.
 
-My background includes applied research at UFG, CEIA, and AKCIT, alongside building products and participating in hackathons. I enjoy turning an idea into something people can try, question, and improve.
+<a href="https://gtechgo.com/sobre/#momentos"><img width="32%" alt="Apresentando o aplicativo do DevFest Cerrado" src="https://raw.githubusercontent.com/tavaresgmg/gtech/main/src/assets/momentos/devfest-cerrado.webp"></a> <a href="https://gtechgo.com/sobre/#momentos"><img width="32%" alt="Painel na Expo Favela Goiás" src="https://raw.githubusercontent.com/tavaresgmg/gtech/main/src/assets/momentos/expo-favela.webp"></a> <a href="https://gtechgo.com/sobre/#momentos"><img width="32%" alt="Encontro DevDay Exchange em Goiânia" src="https://raw.githubusercontent.com/tavaresgmg/gtech/main/src/assets/momentos/devday-exchange.webp"></a>
 
-[LinkedIn](https://www.linkedin.com/in/tavaresgmg) · [Community meetup](https://luma.com/brh4lu6z)
+[Ver palestras, oficinas e premiações](https://gtechgo.com/sobre/#momentos)
+
+## English
+
+I lead platform engineering at ClaraVista, where I work on retail customer data systems. I founded [GTech](https://gtechgo.com/) and co-founded [Viajadoras](https://viajadoras.com/), an app that helps women find travel companions. I also lead AI Tinkerers Goiânia and organize workshops as an OpenAI Codex Ambassador.
+
+For a production example, see the [DevFest Cerrado app](https://github.com/tavaresgmg/devfest-cerrado-2026). For developer tools, start with [Groundcraft](https://github.com/tavaresgmg/groundcraft), [Cairn](https://github.com/tavaresgmg/cairn) or [Simplify](https://github.com/tavaresgmg/codex-simplify-skill).
